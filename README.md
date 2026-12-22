@@ -23,10 +23,12 @@ files/            paper PDFs
 ```
 
 **Add a publication** — copy a `<div class="pub">` block inside `<section id="publications">`.
+Keep all papers in one list, with SteerUMI first and ReCal-VLA second; order the remaining
+papers by first public release (newest first). Set `data-date` to the first public release date. Mark corresponding authors with `<sup>†</sup>`; `*` denotes equal contribution.
 With a teaser image:
 
 ```html
-<div class="pub">
+<div class="pub" data-date="2026-09-01">
   <div class="teaser"><a href="PROJECT_URL"><img src="images/teaser/NAME.jpg" alt="NAME"></a></div>
   <div>
     <div class="pub-title">Paper Title</div>
